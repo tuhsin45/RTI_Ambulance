@@ -1,0 +1,29 @@
+{
+  "ambulance_study": {
+    "total_population": 3890,
+    "cases": 389,
+    "controls": 3501,
+    "ambulance_count": 3136,
+    "non_ambulance_count": 754,
+    "crude_or": 1.2651829573934836,
+    "ci_lower": 0.9841450417841209,
+    "ci_upper": 1.6264756186517917,
+    "p_value": 0.07653861011617272,
+    "significant": false
+  },
+  "ems_night_study": {
+    "total_ambulance": 10434,
+    "cases": 644,
+    "controls": 9790,
+    "night_arrivals": 4809,
+    "day_arrivals": 5625,
+    "odds_ratio": 0.9428360534733043,
+    "ci_lower": 0.8031592606150922,
+    "ci_upper": 1.1068039270920305,
+    "p_value": 0.4879590133733137,
+    "mean_niss_night": 16.938142027690933,
+    "mean_niss_day": 16.439317564947654,
+    "p_value_niss": 0.008111681442536153,
+    "significant": false
+  }
+}

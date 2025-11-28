@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv
+*.egg-info/
+.installed.cfg
+*.egg
+.DS_Store
+.vscode/
+
+# Exclude question files and PDFs
+*.txt
+*.pdf
+Ambulance_Question.txt
+EMS_Question.txt
+
+# Keep only essential files for deployment
